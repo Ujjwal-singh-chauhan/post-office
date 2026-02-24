@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gaon Post Office</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f2f7fb; color:#333; }
+  header { background:#0052a5; color:white; padding:20px; text-align:center; }
+  h1, h2 { margin:10px 0; }
+  .section { padding:20px; }
+  .btn { display:block; width:90%; max-width:400px; margin:10px auto; padding:15px; background:#0078d7; color:white; font-size:18px; text-align:center; border-radius:8px; text-decoration:none; }
+  .btn:hover { background:#005ea3; }
+  .scheme, .service { margin:10px 0; padding:10px; background:white; border-radius:8px; box-shadow:0 2px 4px rgba(0,0,0,0.1); cursor:pointer; }
+  footer { background:#0052a5; color:white; text-align:center; padding:15px; }
+  .icon { width:30px; vertical-align:middle; margin-right:10px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>हमारे गाँव का डाकघर</h1>
+  <p>Welcome to our village Post Office – सरल और भरोसेमंद सेवाएं</p>
+</header>
+
+<div class="section" id="home">
+  <h2>आपकी मदद कैसे करें?</h2>
+  <a href="#schemes" class="btn">📄 सरकारी योजनाएं / Government Schemes</a>
+  <a href="#banking" class="btn">🏦 बैंकिंग सेवाएं / Banking Services</a>
+  <a href="#savings" class="btn">💰 बचत एवं निवेश / Savings & Investment</a>
+  <a href="#apply" class="btn">📝 आवेदन कैसे करें / How to Apply</a>
+  <a href="#help" class="btn">☎️ शिकायत / मदद / Complaint & Help</a>
+</div>
+
+<div class="section" id="schemes">
+  <h2>सरकारी योजनाएं / Government Schemes</h2>
+  <div class="scheme" onclick="speakHindi('PM Kisan किसानों के लिए सालाना सहायता राशि है।')">🌾 PM Kisan</div>
+  <div class="scheme" onclick="speakHindi('Sukanya Samriddhi Yojana बेटियों के लिए बचत योजना है।')">👧 Sukanya Samriddhi Yojana</div>
+  <div class="scheme" onclick="speakHindi('Senior Citizen Savings Scheme वरिष्ठ नागरिकों के लिए बचत और ब्याज देती है।')">👴 Senior Citizen Savings Scheme</div>
+  <div class="scheme" onclick="speakHindi('MNREGA Payments मजदूरों को रोजगार भुगतान प्रदान करता है।')">🛠️ MNREGA Payments</div>
+</div>
+
+<div class="section" id="banking">
+  <h2>बैंकिंग सेवाएं / Banking Services</h2>
+  <div class="service" onclick="speakHindi('India Post Payments Bank पैसे भेजने और लेने के लिए उपयोग करें।')">🏦 India Post Payments Bank</div>
+</div>
+
+<div class="section" id="savings">
+  <h2>बचत एवं निवेश / Savings & Investment</h2>
+  <div class="service" onclick="speakHindi('Recurring Deposit आरडी में पैसा जमा करें।')">💵 Recurring Deposit (RD)</div>
+  <div class="service" onclick="speakHindi('Fixed Deposit एफडी में सुरक्षित निवेश करें।')">💵 Fixed Deposit (FD)</div>
+  <div class="service" onclick="speakHindi('PPF सार्वजनिक भविष्य निधि में जमा करें।')">💵 PPF</div>
+  <div class="service" onclick="speakHindi('Monthly Income Scheme मासिक आय योजना में निवेश करें।')">💵 Monthly Income Scheme (MIS)</div>
+</div>
+
+<div class="section" id="apply">
+  <h2>आवेदन कैसे करें / How to Apply</h2>
+  <p>Step-by-step guides, required documents, downloadable forms.</p>
+</div>
+
+<div class="section" id="help">
+  <h2>शिकायत / मदद / Complaint & Help</h2>
+  <p>फोन नंबर: 1234567890 | WhatsApp: <a href="https://wa.me/1234567890" target="_blank">Chat Now</a></p>
+</div>
+
+<footer>
+  <p>© 2026 Gaon Post Office | सरल और भरोसेमंद सेवाएं</p>
+</footer>
+
+<script>
+function speakHindi(text){
+  if('speechSynthesis' in window){
+    let utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'hi-IN';
+    window.speechSynthesis.speak(utterance);
+  } else {
+    alert('आपका ब्राउज़र स्पीच सपोर्ट नहीं करता।');
+  }
+}
+</script>
+
+</body>
+</html>
